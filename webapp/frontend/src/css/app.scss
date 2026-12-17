@@ -1,0 +1,72 @@
+/* Global helpers. Visual styling comes from Quasar Material components. */
+*,
+*::before,
+*::after {
+  border-radius: 0 !important;
+}
+
+.page-bg {
+  background: #f4f6fa;
+  min-height: 100%;
+}
+body.body--dark .page-bg {
+  background: #121212;
+}
+
+.page-container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.tool-card {
+  overflow: hidden;
+}
+
+.app-header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.manifest-scroll {
+  max-height: 68vh;
+  overflow-y: auto;
+}
+
+.preview-scroll {
+  max-height: 68vh;
+  overflow: auto;
+}
+
+.redacted-output {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  max-height: 60vh;
+  overflow: auto;
+}
+
+.uploader-box {
+  overflow: hidden;
+}
+
+.uploader-box .q-uploader__subtitle {
+  display: none;
+}
+
+.uploader-box .q-uploader__header-content {
+  padding-right: 12px;
+}
+
+.uploader-box .q-uploader__list {
+  padding: 8px;
+}
+
+.uploader-box .q-uploader__file {
+  margin-bottom: 6px;
+}
